@@ -1,0 +1,121 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main-section {
+    background-image: url(/assest/images/acme.jpg);
+      background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+.main-section .logo {
+    margin-left: 50px;
+    padding-top: 30px;
+    color: #ffff;
+    font-size: 1.7rem;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.main-section .btwn {
+    color: burlywood;
+}
+.main-section .slide-in-text {
+    opacity: 0;
+    transform: translateX(-100%);
+    justify-content: center;
+    text-align: center;
+    animation: slideIn 1s forwards;
+    animation-delay: 0.5s;
+}
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.main-section .slide-in-text h2 {
+    font-size: 2.5rem;
+    color: #ffff;
+    padding-top: 180px;
+    margin-left: 150px;
+    line-height: 3rem;
+    font-family: serif;
+    font-weight: 500;
+}
+.main-section .slide-in-text p {
+    font-size: 1.2rem;
+    color: burlywood;
+    margin-bottom: 150px;
+    margin-left: 100px;
+}
+.btn {
+    text-decoration: none;
+    width: 400px;
+    margin-left: 500px;
+    font-size: 1.2rem;
+    background-color: rgb(67, 186, 127);
+    font-weight: 500;
+    padding: 15px;
+    color: #ffff;
+    border-radius: 5px;
+    text-transform: capitalize;
+    transition: 0.3s;
+}
+.btn:hover {
+    background-color: orangered;
+}
+.sec {
+      text-decoration: none;
+    width: 600px;
+    font-size: 1.2rem;
+    background-color: burlywood;
+    font-weight: 500;
+    padding: 15px 25px;
+    color: #ffff;
+    border-radius: 5px;
+    text-transform: capitalize;
+    transition: 0.3s;
+}
+.sec:hover {
+    background-color: orangered;
+}
+.last {
+    margin-left: 50px;
+    font-size: 1rem;
+    color: #ffff;
+    padding-top: 60px;
+}
+.mid {
+    color: burlywood;
+}
+
+
+
+@media (max-width: 768px) {
+    .main-section .slide-in-text h2 {
+      margin-left: 10px;
+        margin-bottom: 10px;
+        width: 400px;
+        font-size: 2rem;
+        line-height: 2.5rem;
+        padding-top: 150px;
+    }
+    .main-section .slide-in-text p {
+        width: 300px;
+        margin-bottom: 150px;
+        margin-left: 70px;
+    }
+    .btn {
+    margin-left: 100px;
+}
+.main-section .slide {
+    color: burlywood;
+}
+.last {
+    padding-top: 60px;
+    margin-left: 20px;
+}
+}
+

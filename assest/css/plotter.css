@@ -1,0 +1,387 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.wrap {
+    background-color: #35424a;
+}
+.navbar {
+   position: fixed;
+    display: flex;
+    justify-content: space-between;
+        opacity: 0;
+    transform: translateX(-100%);
+    animation: slideIn 1s forwards;
+    animation-delay: 0.5s;
+    margin-bottom: 10px;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.navbar .logo {
+        margin-left: 50px;
+    color: #ffff;
+    font-size: 1.5rem;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-top: 30px;
+}
+.navbar .btwn {
+    color: burlywood;
+}
+.closebtn {
+    display: none;
+    font-size: 1.8rem;
+    color: #fff;
+    position: absolute;
+    cursor: pointer;
+    top: 10px;
+    right: 50px;
+}
+.menu {
+    display: none;  
+    font-size: 1.5rem;
+    color: burlywood;
+    padding-top: 40px;
+    margin-right: 80px;
+}
+.list {
+    display: flex;
+    padding-top: 40px;
+    gap: 50px;
+    margin-right: 200px;
+}
+.list a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: burlywood;
+}
+.list a:hover {
+    color: rgb(67, 186, 127);
+}
+.last {
+    margin-left: 50px;
+    font-size: 1rem;
+    color: #ffff;
+    padding-top: 60px;
+}
+.mid {
+    color: burlywood;
+}
+.container .heading {
+    padding-top: 100px;
+    font-size: 2.3rem;
+    color: burlywood;
+    align-self: center;
+    font-weight: 500;
+    margin-left: 550px;
+    margin-bottom: 15px;
+}
+.section .sub-head {
+    font-size: 1.3rem;
+    color: #fff;
+    margin-left: 20px;
+    margin-bottom: 50px;
+    line-height: 35px;
+    font-weight: 200;
+    width: 80rem;
+}
+.sub-sec img {
+    margin-left: 400px;
+    margin-bottom: 10px;
+}
+.sub-sec .par {
+    font-size: 1.3rem;
+    margin-left: 550px;
+    color: #fff;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+.head {
+    margin-left: 500px;
+    font-size: 1.5rem;
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.inkjet {
+    margin-left: 300px;
+    width: 800px;
+    background-color: #fff;
+    border: #fff 1px solid;
+    margin-bottom: 80px;
+}
+.inkjet h2 {
+    font-size: 1.6rem;
+    padding-top: 20px;
+    margin-bottom: 15px;
+    margin-left: 200px;
+    font-weight: 400px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.inkjet p {
+    font-size: 1.3rem;
+    margin-left: 20px;
+    color: #35424a;
+    width: 700px;
+    line-height: 35px;
+    margin-bottom: 30px;
+}
+.flatbed {
+    margin-left: 300px;
+    width: 800px;
+    background-color: #fff;
+    border: #fff 1px solid;
+    margin-bottom: 80px;
+}
+.flatbed h2 {
+    font-size: 1.6rem;
+    padding-top: 20px;
+    margin-bottom: 15px;
+    margin-left: 200px;
+    font-weight: 400px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.flatbed p {
+    font-size: 1.3rem;
+    margin-left: 20px;
+    color: #35424a;
+    width: 700px;
+    line-height: 35px;
+    margin-bottom: 30px;
+}
+.drum {
+    margin-left: 300px;
+    width: 800px;
+    background-color: #fff;
+    border: #fff 1px solid;
+    margin-bottom: 80px;
+}
+.drum h2 {
+    font-size: 1.6rem;
+    padding-top: 20px;
+    margin-bottom: 15px;
+    margin-left: 200px;
+    font-weight: 400px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.drum p {
+    font-size: 1.3rem;
+    margin-left: 20px;
+    color: #35424a;
+    width: 700px;
+    line-height: 35px;
+    margin-bottom: 30px;
+}
+img {
+    margin-bottom: 30px;
+    margin-left: 200px;
+}
+.sec {
+    margin-bottom: 50px;
+}
+.advantages h3 {
+       font-size: 1.5rem;
+    margin-left: 300px;
+    margin-bottom: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.advantages p {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    color: black;
+}
+.disadvantages h3 {
+       font-size: 1.5rem;
+    margin-left: 300px;
+    margin-bottom: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.disadvantages p {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    color: black;
+}
+.uses h3 {
+       font-size: 1.5rem;
+    margin-left: 200px;
+    margin-bottom: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.uses p {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    color: black;
+}
+.sub-works {
+    border:  #fff 1px solid;
+    width: 600px;
+    background-color:  #fff;
+    margin-left: 350px;
+    margin-bottom: 60px;
+}
+.works h1 {
+    font-size: 1.7rem;
+    color: black;
+    margin-left: 450px;
+    font-weight: 500;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 10px;
+}
+.sub-works p {
+    padding-top: 13px;
+       font-size: 1.2rem;
+    font-weight: 700;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 20px;
+     margin-left: 10px;
+     font-weight: 500;
+}
+.sub-works .thin {
+    margin-bottom: 20px;
+}
+.questions {
+   border: rgb(67, 186, 127) 1px solid;
+   background-color: rgb(67, 186, 127);
+   color: #fff;
+   font-size: 1.3rem;
+   padding: 15px;  
+   margin-left: 500px;
+   text-decoration: none;
+   border-radius: 5px;  
+}
+
+
+
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px;  
+        margin-bottom: 20px;     
+    }
+    .list {
+        position: absolute;
+        flex-direction: column;
+        padding: 20px 60px;
+        top: 8rem;
+        transition: left 0.3s ease-in-out;
+        left: -100%;
+        gap: 30px;
+        width: 200px;
+        padding: 30px;
+        background-color: blueviolet;
+    }
+    .list a {
+        font-size: 1rem;
+        padding-top: 10px;
+    }
+    .closebtn {
+        display: block;
+    }
+    .menu {
+        display: block;
+    }
+    .navbar .logo {
+        align-self: center;
+    }
+    .last {
+    padding-top: 60px;
+    margin-left: 20px;
+    }
+    .container .heading {
+        margin-left: 50px;
+        font-size: 1.6rem;
+        padding-top: 140px;
+    }
+    .section .sub-head {
+        width: 25rem;
+        margin-left: 10px;
+        line-height: 35px;
+    }
+        .sub-sec img {
+        width: 400px;
+        height: 200px;
+        margin-left: 20px;
+    }
+    .sub-sec {
+        margin-bottom: 30px;
+    }
+    .sub-sec .par {
+        margin-left: 160px;
+    }
+     .inkjet {
+        margin-left: 40px;
+        width: 380px;
+    }
+    .inkjet h2 {
+        margin-left: 50px;
+    }
+    .inkjet p {
+        width: 350px;
+    }
+     .flatbed {
+        margin-left: 40px;
+        width: 380px;
+    }
+    .flatbed h2 {
+        margin-left: 50px;
+    }
+    .flatbed p {
+        width: 350px;
+    }
+    .drum {
+        margin-left: 40px;
+        width: 380px;
+    }
+    .drum h2 {
+        margin-left: 50px;
+    }
+    .drum p {
+        width: 350px;
+    }
+     .advantages h3 {
+        margin-left: 50px;
+    }
+    .advantages p {
+      font-size: 1.4rem;
+    }
+     .disadvantages h3 {
+        margin-left: 50px;
+    }
+    .disadvantages p {
+      font-size: 1.4rem;
+    }
+     .uses h3 {
+        margin-left: 50px;
+    }
+    .uses p {
+      font-size: 1.4rem;
+    }
+    .works h1 {
+        margin-left: 30px;
+    }
+    .sub-works {
+        margin-left: 30px;
+        width: 350px;
+    }
+       img {
+        margin-left: 40px;
+    }
+     .questions {
+        margin-left: 50px;
+    }
+    .head {
+        margin-left: 100px;
+    }
+}

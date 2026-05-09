@@ -1,0 +1,280 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.puzzle-area .head {
+   font-size: 1.7rem;
+   margin-left: 200px;
+   font-weight: 600;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   margin-bottom: 30px;
+   padding-top: 100px;
+}
+.items {
+    margin-left: 100px;
+    margin-bottom: 50px;
+}
+.items h1 {
+    margin-left: 300px;
+    font-size: 1.8rem;
+}
+.item {
+    margin-left: 100px;
+    margin-bottom: 50px;
+}
+.item h1 {
+    margin-left: 300px;
+    font-size: 1.8rem;
+}
+.dropzones .first {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 20px;
+    margin-left: 60px;
+}
+.dropzones .sec {
+    display: flex;
+    gap: 50px;
+    margin-left: 60px;
+}
+
+.dropzones .first .dropBox {
+    font-size: 0.95rem;
+    font-weight: 400;
+    border: 2px #eee solid;
+    padding: 25px;
+}
+.dropzones .sec .dropBox {
+    font-size: 0.95rem;
+    font-weight: 400;
+    border: 2px #eee solid;
+    padding: 25px;
+}
+.dropzones .firsts {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 20px;
+    margin-left: 60px;
+}
+.dropzones .secs {
+    display: flex;
+    gap: 50px;
+    margin-left: 60px;
+}
+
+.dropzones .firsts .dropBox {
+    font-size: 0.95rem;
+    font-weight: 400;
+    border: 2px #eee solid;
+    padding: 25px;
+}
+.dropzones .secs .dropBox {
+    font-size: 0.95rem;
+    font-weight: 400;
+    border: 2px #eee solid;
+    padding: 25px;
+}
+.navbar {
+    position: fixed;
+    background-color: #35424a;
+    display: flex;
+    justify-content: space-between;
+        opacity: 0;
+    transform: translateX(-100%);
+    animation: slideIn 1s forwards;
+    animation-delay: 0.5s;
+    padding: 20px;
+    border-bottom: 2px solid burlywood;
+    margin-bottom: 10px;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.navbar .logo {
+        margin-left: 50px;
+    color: #ffff;
+    font-size: 1.5rem;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.navbar .btwn {
+    color: burlywood;
+}
+.closebtn {
+    display: none;
+    font-size: 1.8rem;
+    color: #fff;
+    position: absolute;
+    cursor: pointer;
+    top: 10px;
+    right: 50px;
+}
+.menu {
+    display: none;  
+    font-size: 1.5rem;
+    color: burlywood;
+    padding-top: 20px;
+    margin-right: 80px;
+}
+.list {
+    display: flex;
+    gap: 50px;
+    margin-right: 200px;
+    align-self: center;
+}
+.list a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: burlywood;
+}
+.list a:hover {
+    color: rgb(67, 186, 127);
+}
+.last {
+    margin-left: 50px;
+    font-size: 1rem;
+    color: #35424a;
+    padding-top: 50px;
+}
+.mid {
+    color: burlywood;
+}
+.dropzones {
+    margin-bottom: 30px;
+}
+.item img {
+    margin-left: 20px;
+}
+.note h3 {
+    margin-left: 80px;
+    margin-bottom: 10px;
+    padding-top: 50px;
+    font-size: 1.7rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.note p {
+   font-size: 1.1rem;
+   margin-left: 15px;
+   margin-bottom: 15px;
+}
+.note .last-note {
+    margin-bottom: 30px;
+}
+
+
+
+
+@media (max-width: 768px) {
+     .navbar {
+        padding: 20px;  
+        margin-bottom: 20px;     
+    }
+    .list {
+        position: absolute;
+        flex-direction: column;
+        padding: 20px 60px;
+        top: 8rem;
+        transition: left 0.3s ease-in-out;
+        left: -100%;
+        gap: 30px;
+        width: 200px;
+        padding: 30px;
+        background-color: blueviolet;
+    }
+    .list a {
+        font-size: 1rem;
+        padding-top: 10px;
+    }
+    .closebtn {
+        display: block;
+    }
+    .menu {
+        display: block;
+        }
+    .navbar .logo {
+        align-self: center;
+    }
+.puzzle-area .head {
+    font-size: 1.2rem;
+    margin-left: 50px;
+    width: 400px;
+    margin-bottom: 10px;
+    color: purple;
+}
+.puzzle-area .items {
+    margin-left: 50px;
+    margin-bottom: 20px;
+}
+.items h1 {
+    margin-left: 50px;
+}
+.items img {
+    width: 80px;
+    margin-left: 30px;
+}
+.item h1 {
+    margin-left: 50px;
+}
+.item img {
+    width: 80px;
+    margin-left: 50px;
+}
+.dropzones .first .dropBox {
+    font-size: 0.8rem;
+    font-weight: 400;
+    padding: 12px 10px;
+}
+.dropzones .first {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+    margin-left: 10px;
+}
+.dropzones .sec {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+    margin-left: 10px;
+}
+.dropzones .sec .dropBox {
+    font-size: 0.8rem;
+    font-weight: 400;
+    padding: 12px;
+}
+.dropzones .firsts .dropBox {
+    font-size: 0.8rem;
+    font-weight: 400;
+    padding: 12px 10px;
+}
+.dropzones .firsts {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    margin-left: 15px;
+}
+.dropzones .secs {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    margin-left: 15px;
+}
+.dropzones .secs .dropBox {
+    font-size: 0.8rem;
+    font-weight: 400;
+    padding: 12px;
+}
+.last {
+    margin-left: 30px;
+    font-size: 0.9rem;
+    padding-top: 20px;
+}
+}
+

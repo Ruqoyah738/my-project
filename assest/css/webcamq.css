@@ -1,0 +1,227 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.wrap {
+    background-color: #35424a;
+}
+.navbar {
+   position: fixed;
+    display: flex;
+    justify-content: space-between;
+        opacity: 0;
+    transform: translateX(-100%);
+    animation: slideIn 1s forwards;
+    animation-delay: 0.5s;
+    margin-bottom: 10px;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.navbar .logo {
+        margin-left: 50px;
+    color: #ffff;
+    font-size: 1.5rem;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-top: 30px;
+}
+.navbar .btwn {
+    color: burlywood;
+}
+.closebtn {
+    display: none;
+    font-size: 1.8rem;
+    color: #fff;
+    position: absolute;
+    cursor: pointer;
+    top: 10px;
+    right: 50px;
+}
+.menu {
+    display: none;  
+    font-size: 1.5rem;
+    color: burlywood;
+    padding-top: 40px;
+    margin-right: 80px;
+}
+.list {
+    display: flex;
+    padding-top: 40px;
+    gap: 50px;
+    margin-right: 200px;
+}
+.list a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: burlywood;
+}
+.list a:hover {
+    color: rgb(67, 186, 127);
+}
+.last {
+    margin-left: 50px;
+    font-size: 1rem;
+    color: #ffff;
+    padding-top: 60px;
+}
+.mid {
+    color: burlywood;
+}
+.btn {
+    text-decoration: none;
+    width: 400px;
+    margin-left: 600px;
+    font-size: 1.2rem;
+    background-color: rgb(67, 186, 127);
+    font-weight: 500;
+    padding: 15px;
+    color: #ffff;
+    border-radius: 5px;
+    text-transform: capitalize;
+    transition: 0.3s;
+}
+.btn:hover {
+    background-color: orangered;
+}
+.sec {
+      text-decoration: none;
+    width: 600px;
+    font-size: 1.2rem;
+    background-color: burlywood;
+    font-weight: 500;
+    padding: 15px 25px;
+    color: #ffff;
+    border-radius: 5px;
+    text-transform: capitalize;
+    transition: 0.3s;
+}
+.sec:hover {
+    background-color: orangered;
+}
+.firstq {
+    padding-top: 100px;
+    color: #fff;
+    margin-left: 50px;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+}
+h1 {
+    color: #fff;
+    margin-left: 50px;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.quiz-box {
+    margin-left: 150px;
+    background-color: rgb(204, 121, 13);
+    width: 600px;
+    border-radius: 5px;
+    margin-bottom: 40px;
+}
+.question {
+    padding-top: 15px;
+    margin-left: 15px;
+    color: #fff;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    font-weight: 400;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.option {
+     margin-left: 15px;
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.submitBtn {
+    margin-left: 200px;
+    width: 150px;
+     font-size: 1.2rem;
+    background-color: rgb(67, 186, 127);
+    font-weight: 500;
+    padding: 15px;
+    color: #ffff;
+    border-radius: 5px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    border-style: none;
+}
+.result {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px;  
+        margin-bottom: 20px;     
+    }
+    .list {
+        position: absolute;
+        flex-direction: column;
+        padding: 20px 60px;
+        top: 8rem;
+        transition: left 0.3s ease-in-out;
+        left: -100%;
+        gap: 30px;
+        width: 200px;
+        padding: 30px;
+        background-color: blueviolet;
+    }
+    .list a {
+        font-size: 1rem;
+        padding-top: 10px;
+    }
+    .closebtn {
+        display: block;
+    }
+    .menu {
+        display: block;
+    }
+    .navbar .logo {
+        align-self: center;
+    }
+    .last {
+    padding-top: 60px;
+    margin-left: 20px;
+    }
+     .btn {
+    margin-left: 100px;
+}
+.quiz-box {
+    width: 350px;
+    margin-left: 50px;
+}
+.submitBtn {
+    margin-left: 50px;
+}
+.question {
+    font-size: 1.2rem;
+}
+.result {
+    font-size: 1.3rem;
+}
+}

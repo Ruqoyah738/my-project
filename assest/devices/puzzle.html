@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoftInk</title>
+     <link rel="stylesheet" href="/assest/css/puzzle.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha12-2SwdPD6INVrV/1HTZb02nodKhrnDdJK9/kg2XDlr9uGqPo1cUbujc+IYdlYdEErWNu69g
+    VcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous"  referrerpolicy="no-referrer" />
+</head>
+<body>
+       <nav class="navbar">
+             <h1 class="logo">Soft<span class="btwn">Ink</span></h1>
+             <nav class="list">
+                 <div class="closebtn">
+                    <i class="fa-solid fa-xmark"></i>
+                </div>
+                <a href="/index.html">Home</a>
+                <a href="/assest/devices/learn.html">Learn More</a>
+                <a href="/assest/devices/contact.html">Contact Us</a>
+             </nav>
+              <div class="menu">
+            <i class="fa-solid fa-bars-staggered"></i>
+            </div>
+        </nav>
+    <div class="puzzle-area">
+        <h1 class="head">Can you match each hardware to it name? Give it a try!</h1>
+    <div class="items">
+        <h1>SECTION A</h1>
+        <img src="/assest/images/plotter.jpg" id="plotter" draggable="true" ondragstart="drag(event)" width="100px">
+        <img src="/assest/images/UPS.jpg" id="UPS" draggable="true" ondragstart="drag(event)" width="100px">
+        <img src="/assest/images/speaker.jpg" id="speaker" draggable="true" ondragstart="drag(event)" width="100px">
+        <img src="/assest/images/keyboard 2.jpg" id="keyboard" draggable="true" ondragstart="drag(event)" width="100px">
+        <img src="/assest/images/webcam.jpg" id="webcam" draggable="true" ondragstart="drag(event)" width="100px">
+       <img src="/assest/images/monitor 2.jpg" id="monitor" draggable="true" ondragstart="drag(event)" width="100px">
+        </div>
+    </div>
+    <div class="dropzones">
+        <div class="first">
+        <div id="dropKeyboard" class="dropBox" ondrop="drop(event)" ondragover="allowDrop(event)">
+            Drop Here:
+            <strong>keyboard</strong>
+            <p class="feedback"></p>
+        </div>
+         <div id="dropPlotter" class="dropBox" ondrop="drop(event)" ondragover="allowDrop(event)">
+            Drop Here:
+            <strong>plotter</strong>
+            <p class="feedback"></p>
+        </div>
+           <div id="dropMonitor" class="dropBox" ondrop="drop(event)" ondragover="allowDrop(event)">
+            Drop Here:
+            <strong>monitor</strong>
+            <p class="feedback"></p>
+        </div>
+        </div>
+        <div class="sec">
+          
+           <div id="dropSpeaker" class="dropBox" ondrop="drop(event)" ondragover="allowDrop(event)">
+            Drop Here:
+            <strong>speaker</strong>
+            <p class="feedback"></p>
+        </div>
+           <div id="dropUps" class="dropBox" ondrop="drop(event)" ondragover="allowDrop(event)">
+            Drop Here:
+            <strong>UPS</strong>
+            <p class="feedback"></p>
+        </div>
+           <div id="dropWebcam" class="dropBox" ondrop="drop(event)" ondragover="allowDrop(event)">
+            Drop Here:
+            <strong>webcam</strong>
+            <p class="feedback"></p>
+        </div>
+        </div>
+    </div>
+
+      <div class="item">
+        <h1>SECTION B</h1>
+        <nav>
+        <img src="/assest/images/LCD Monitor.jpg" id="LCD" draggable="true" ondragstart="drag(event)" width="150px">
+        <img src="/assest/images/mechanical keyboard.jpg" id="mechanical" draggable="true" ondragstart="drag(event)" width="150px">
+        </nav>
+        <nav>
+        <img src="/assest/images/flatbed.jpg" id="flatbed" draggable="true" ondragstart="drag(event)" width="150px">
+        <img src="/assest/images/ergonomickeyboard.jpg" id="ergonomic" draggable="true" ondragstart="drag(event)" width="150px">
+        </nav>
+
+        </div>
+
+        <div class="dropzones">
+        <div class="firsts">
+        <div id="dropErgonomic" class="dropBox" ondrop="drop(event)" ondragover="allowDrop(event)">
+            Drop Here:
+            <strong>Ergonomic</strong>
+            <p class="feedback"></p>
+        </div>
+         <div id="dropFlatbed" class="dropBox" ondrop="drop(event)" ondragover="allowDrop(event)">
+            Drop Here:
+            <strong>Flatbed</strong>
+            <p class="feedback"></p>
+        </div>
+        </div>
+        <div class="secs">
+          
+           <div id="dropMechanical" class="dropBox" ondrop="drop(event)" ondragover="allowDrop(event)">
+            Drop Here:
+            <strong>Mechanical</strong>
+            <p class="feedback"></p>
+        </div>
+           <div id="dropLCD" class="dropBox" ondrop="drop(event)" ondragover="allowDrop(event)">
+            Drop Here:
+            <strong>LCD</strong>
+            <p class="feedback"></p>
+        </div>
+        </div>
+
+        <nav class="note">
+         <h3>NOTE</h3>
+         <p>Ergonomic = Ergonomic Keyboard</p>
+         <p>Mechanical = Mechanical Keyboard</p>
+         <p>Flatbed = Flatbed plotter</p>
+         <p class="last-note">LCD = LCD Monitor</p>
+        </nav>
+
+    </div>
+           <p class="last">All rights reserved &copy; 2025 Soft<span class="mid">Ink.</span></p>
+    <p id="resultMsg"></p>
+
+    <script src="/assest/script.js"></script>
+</body>
+</html>
